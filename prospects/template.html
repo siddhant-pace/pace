@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: letter landscape; margin: 0.3in; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color:#14161A; font-size:5.7pt; margin:0; }
+.pg1 { page-break-after: always; font-size:8.6pt; line-height:1.35; }
+.pg1 h1 { font-size:20pt; margin:0 0 4px; letter-spacing:-.01em; }
+.kicker { font-size:8pt; color:#666; margin:0 0 12px; }
+.test { font-size:11.5pt; margin:0 0 14px; color:#333; } .test b { color:#14161A; }
+.cols { display:flex; gap:18px; } .col { flex:1; }
+h2 { font-size:9pt; text-transform:uppercase; letter-spacing:.06em; color:#555; border-bottom:1.2px solid #14161A; padding-bottom:2px; margin:0 0 6px; }
+.why p { margin:0 0 7px; } .why b { display:block; }
+.score td { padding:2px 4px; font-size:8.2pt; border-bottom:0.5px solid #ddd; } .score td.p { text-align:right; font-weight:700; width:34px; }
+.funnel { display:flex; gap:6px; margin:4px 0 10px; } .funnel div { flex:1; background:#EEF1F4; padding:6px; text-align:center; font-size:7.6pt; color:#444; } .funnel b { display:block; font-size:13pt; color:#14161A; }
+.week p { margin:0 0 5px; }
+h1.l { font-size:12.5pt; margin:0 0 2px; } .sub { font-size:7.8pt; color:#444; margin:0 0 4px; }
+table.list { width:100%; border-collapse:collapse; table-layout:fixed; }
+.list th { text-align:left; font-size:6.6pt; text-transform:uppercase; letter-spacing:.04em; color:#555; border-bottom:1.2px solid #14161A; padding:2px 4px; }
+.list td { vertical-align:top; padding:1px 4px; border-bottom:0.5px solid #ddd; line-height:1.1; }
+tr.g td { background:#EEF1F4; font-weight:700; font-size:7.2pt; padding:2.5px 4px; border-bottom:none; }
+.n { color:#888; } .m { color:#555; } .q { font-style:italic; } .s { text-align:center; font-weight:700; }
+.st { color:#14161A; font-weight:600; } .w { color:#2b6; }
+.foot { margin-top:4px; font-size:6.6pt; color:#444; }
+</style></head><body>
+<div class="pg1">
+<h1>Every new policy hires a back office.</h1>
+<p class="kicker">Siddhant Tiwary · siddhanttiwary.com · Application to Pace: Business Operations (New York) · Nov 2026</p>
+<p class="test">So the question that finds Pace's next customers: <b>how fast is this insurer's premium growing, and who is doing the paperwork today?</b></p>
+<div class="cols">
+<div class="col why"><h2>Why that test works</h2>
+<p><b>1. Ops cost is variable cost.</b>Intake, endorsements, COIs and FNOL are a cost per policy and per claim. A carrier growing premium 30% a year needs roughly 30% more hands, or an outsourcer. Agents make the next policy's paperwork close to free.</p>
+<p><b>2. Outsourcing is the tell.</b>A 10-K that says "third-party administrators" or "outsourced adjusters" means the insurer already pays someone else for this work. Pace then replaces a vendor line, not a team, which is an easier yes.</p>
+<p><b>3. The expense ratio is the price tag.</b>Every point of expense ratio is a point of combined ratio. Carriers above 30% feel every hire; carriers near 20% have less to save.</p>
+<p><b>4. Pace has already won this shape.</b>Palomar, a fast-growing specialty carrier, says Pace resolves 90%+ of cases without a human touch. Prudential, WTW and Newfront show the same work sells in life and broking.</p>
+</div>
+<div class="col"><h2>The scoring model (out of 100)</h2>
+<table class="score">
+<tr><td>Premium growth: 30%+ 25, 20%+ 20, 10%+ 13</td><td class="p">25</td></tr>
+<tr><td>Already outsources ops: TPAs, outside adjusters, carrier paper</td><td class="p">20</td></tr>
+<tr><td>Volume work matches Pace's live workflows</td><td class="p">15</td></tr>
+<tr><td>Expense ratio: 30%+ 10, 25%+ 7</td><td class="p">10</td></tr>
+<tr><td>Scale: $1B+ premium 10, $300M+ 7</td><td class="p">10</td></tr>
+<tr><td>Why now: expansion, AI-ops push, ops hiring, cat surge</td><td class="p">10</td></tr>
+<tr><td>Public or venture-backed</td><td class="p">5</td></tr>
+<tr><td>Warm path (shared investor with Pace)</td><td class="p">5</td></tr>
+</table>
+<p style="font-size:7.6pt;color:#555;margin:4px 0 10px">Excluded: Pace's named customers, BPO and insurance-AI competitors, giants with in-house AI programs, and companies mid-acquisition.</p>
+<h2>How I found them</h2>
+<div class="funnel"><div><b>{{VERIFIED}}</b>insurers checked against 10-Ks and press</div><div><b>{{N}}</b>ranked, next page</div><div><b>{{FAST}}</b>growing premium 20%+ a year</div><div><b>{{OUT}}</b>already pay outsiders for ops</div></div>
+</div>
+<div class="col week"><h2>What I'd do in week one</h2>
+<p><b>Mon:</b> turn each top-10 insurer's 10-K into one row of ops volume: policies in force, claims, staff, TPA spend where disclosed.</p>
+<p><b>Tue:</b> write a one-page business case for each of the {{TOPA}} tier-A names: the workflow Pace would take first and the hours it covers.</p>
+<p><b>Wed:</b> walk GTM through the list and log which names are already in the pipeline.</p>
+<p><b>Thu:</b> rebuild the model as a shared sheet so sales can re-score after every call.</p>
+<p><b>Fri:</b> re-weight with what GTM knows and write up which segment closes fastest.</p>
+<p style="margin-top:10px;color:#444">Model, data and sources: github.com/siddhanttiwary25-eng/pace-prospects. Rerunning it takes one command.</p>
+</div>
+</div>
+</div>
+<h1 class="l">{{N}} insurers whose premium is outrunning their back office</h1>
+<p class="sub">Ranked by the model on page 1. Premium, growth and outsourcing lines come from 10-Ks, earnings releases and funding press (sources in the repo). First notes are written as a Pace associate.</p>
+<table class="list"><colgroup><col style="width:2.3%"><col style="width:12%"><col style="width:12%"><col style="width:34%"><col style="width:35%"><col style="width:4.7%"></colgroup>
+<tr><th>#</th><th>Person</th><th>Company · lines</th><th>Premium · why now · who does the paperwork</th><th>First note I'd send</th><th>Fit</th></tr>
+{{ROWS}}
+</table>
+<p class="foot">A = 75+, B = 60–74. Ryan Specialty, Baldwin and Ethos show revenue, not premium. Nothing here has been sent to anyone.</p>
+</body></html>
