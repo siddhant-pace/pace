@@ -1,4 +1,4 @@
-# pace-prospects
+# pace
 
 Which insurers need [Pace](https://www.withpace.com) next? A small, rerunnable prospect model built for my application to Pace's Business Operations role (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
